@@ -560,7 +560,6 @@ window.WORKS=[
   var html=(window.WORKS||[]).map(function(w,i){
    return '<a class="wk" href="'+esc(w.u)+'" target="_blank" rel="noopener"><video muted loop playsinline autoplay preload="metadata" poster="'+esc(w.p)+'" src="'+esc(w.v)+'"></video><span class="wk-tag">'+esc(w.tag?w.tag[k]:(ar?"شرح كامل":"Full tutorial"))+'</span><div class="wk-b"><b>'+esc(w.t[k])+'</b><p>'+esc(w.d[k])+'</p><i>'+esc(w.m[k])+'</i><em>'+esc(w.c?w.c[k]:(ar?"اتعلّم إزاي اتعمل ↖":"Learn how it’s made ↗"))+'</em></div></a>';
   }).join("");
-  html+='<div class="wk wk-soon"><div><s>✦</s><b>'+(ar?"العمل الجاي":"Next film")+'</b><p>'+(ar?"كل فيلم جديد بينزل معاه شرحه هنا.":"Every new film I post gets its own tutorial here.")+'</p></div></div>';
   el.innerHTML=html;
   el.querySelectorAll("video").forEach(function(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})});
  }
